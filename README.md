@@ -39,6 +39,25 @@ npx http-server -p 8080
 php -S localhost:8080
 ```
 
+## 🔐 Autenticación
+
+El portafolio está protegido con Firebase Authentication para controlar el acceso.
+
+### Configuración Inicial
+
+1. **Sigue la guía de configuración**: [FIREBASE_SETUP.md](FIREBASE_SETUP.md)
+2. Crea tu proyecto en Firebase Console
+3. Configura las credenciales en `js/firebase-config.js`
+4. Crea tu usuario administrador
+
+### Uso
+
+- **Login**: Al acceder al portafolio, serás redirigido a la página de login
+- **Logout**: Click en el botón "Cerrar Sesión" en el header
+- **Protección**: Todas las páginas requieren autenticación
+
+Para más detalles, consulta la [Guía Completa de Configuración](FIREBASE_SETUP.md).
+
 ## 📁 Estructura del Proyecto
 
 ```

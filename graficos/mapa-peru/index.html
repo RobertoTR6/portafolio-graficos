@@ -9,6 +9,13 @@
     <!-- Enlace a la hoja de estilos CSS -->
     <link rel="stylesheet" href="estilos.css">
 
+    <!-- Firebase Authentication Protection -->
+    <script type="module">
+        import { protectPage } from '../../js/auth.js';
+        // Protect this page - redirect to login if not authenticated
+        protectPage();
+    </script>
+
     <!-- Incluir librerías JavaScript externas -->
     <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>

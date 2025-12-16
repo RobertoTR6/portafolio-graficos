@@ -8,27 +8,27 @@
     --color-primary-dark: #1e40af;
     --color-secondary: #7c3aed;
     --color-accent: #f59e0b;
-    
+
     /* Colores de Fondo */
     --color-bg: #ffffff;
     --color-bg-alt: #f8fafc;
     --color-bg-card: #ffffff;
-    
+
     /* Colores de Texto */
     --color-text: #1e293b;
     --color-text-light: #64748b;
     --color-text-lighter: #94a3b8;
-    
+
     /* Bordes y Sombras */
     --color-border: #e2e8f0;
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
     --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
     --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
     --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
-    
+
     /* Tipografía */
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    
+
     /* Espaciado */
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
@@ -36,13 +36,13 @@
     --spacing-lg: 2rem;
     --spacing-xl: 3rem;
     --spacing-2xl: 4rem;
-    
+
     /* Border Radius */
     --radius-sm: 0.375rem;
     --radius-md: 0.5rem;
     --radius-lg: 0.75rem;
     --radius-xl: 1rem;
-    
+
     /* Transiciones */
     --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
     --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -134,6 +134,34 @@ body {
 .nav-link.active {
     color: var(--color-primary);
     background-color: rgba(37, 99, 235, 0.1);
+}
+
+/* Logout Button */
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background-color: transparent;
+    color: var(--color-text-light);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 0.9375rem;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.btn-logout:hover {
+    color: #dc2626;
+    background-color: rgba(220, 38, 38, 0.1);
+    border-color: #dc2626;
+}
+
+.btn-logout svg {
+    width: 18px;
+    height: 18px;
 }
 
 /* ===================================================================
@@ -283,9 +311,12 @@ body {
 }
 
 @keyframes float {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0px);
     }
+
     50% {
         transform: translateY(-20px);
     }
@@ -564,28 +595,28 @@ body {
     .hero-visual {
         display: none;
     }
-    
+
     .hero {
         padding: var(--spacing-xl) 0;
     }
-    
+
     .hero-title {
         font-size: 2.5rem;
     }
-    
+
     .nav {
         gap: var(--spacing-sm);
     }
-    
+
     .graphics-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .footer-content {
         flex-direction: column;
         text-align: center;
     }
-    
+
     .card-stats {
         justify-content: space-around;
     }
@@ -596,12 +627,12 @@ body {
         flex-direction: column;
         width: 100%;
     }
-    
+
     .btn {
         width: 100%;
         justify-content: center;
     }
-    
+
     .container {
         padding: 0 var(--spacing-sm);
     }

@@ -28,3 +28,6 @@ desktop.ini
 # Archivos temporales
 *.tmp
 *.temp
+
+# Firebase - Proteger credenciales
+js/firebase-config.local.js
