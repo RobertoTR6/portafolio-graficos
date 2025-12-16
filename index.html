@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de visualizaciones de datos y gráficos interactivos">
+    <title>Portafolio de Gráficos | Visualización de Datos</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="8" fill="url(#gradient)" />
+                        <path d="M8 16L14 10L18 14L24 8" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M8 24L14 18L18 22L24 16" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#2563eb" />
+                                <stop offset="100%" stop-color="#7c3aed" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">DataViz</span>
+                </div>
+                <nav class="nav">
+                    <a href="#inicio" class="nav-link active">Inicio</a>
+                    <a href="#graficos" class="nav-link">Gráficos</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <circle cx="8" cy="8" r="8" fill="#22c55e" opacity="0.2" />
+                        <circle cx="8" cy="8" r="4" fill="#22c55e" />
+                    </svg>
+                    <span>Portafolio de Visualizaciones</span>
+                </div>
+                <h1 class="hero-title">
+                    Transformando Datos en
+                    <span class="gradient-text">Historias Visuales</span>
+                </h1>
+                <p class="hero-description">
+                    Explora una colección de visualizaciones de datos interactivas y gráficos diseñados
+                    para comunicar información compleja de manera clara y atractiva.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#graficos" class="btn btn-primary">
+                        Ver Gráficos
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#contacto" class="btn btn-secondary">Contacto</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon">📊</div>
+                    <div class="card-label">Mapas Interactivos</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">📈</div>
+                    <div class="card-label">Análisis de Datos</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🗺️</div>
+                    <div class="card-label">Visualizaciones</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Graphics Gallery -->
+    <section class="gallery" id="graficos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galería de Gráficos</h2>
+                <p class="section-description">
+                    Visualizaciones de datos interactivas creadas con tecnologías web modernas
+                </p>
+            </div>
+
+            <div class="graphics-grid">
+                <!-- Mapa de Perú Card -->
+                <article class="graphic-card">
+                    <div class="card-image">
+                        <div class="card-overlay">
+                            <a href="graficos/mapa-peru/index.html" class="card-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M15 12L9 6M15 12L9 18M15 12H3" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M21 12H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                                Ver Gráfico
+                            </a>
+                        </div>
+                        <div class="card-preview">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200" fill="none">
+                                <rect width="200" height="200" fill="url(#mapGradient)" />
+                                <path d="M60 80L80 60L100 80L120 60L140 80" stroke="white" stroke-width="3"
+                                    stroke-linecap="round" opacity="0.6" />
+                                <circle cx="70" cy="90" r="8" fill="white" opacity="0.8" />
+                                <circle cx="100" cy="110" r="12" fill="white" opacity="0.9" />
+                                <circle cx="130" cy="95" r="10" fill="white" opacity="0.7" />
+                                <defs>
+                                    <linearGradient id="mapGradient" x1="0" y1="0" x2="200" y2="200">
+                                        <stop offset="0%" stop-color="#f43f5e" />
+                                        <stop offset="100%" stop-color="#ec4899" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Mapa Choropleth</span>
+                            <span class="tag">Interactivo</span>
+                        </div>
+                        <h3 class="card-title">Casos Atendidos por Departamento - Perú</h3>
+                        <p class="card-description">
+                            Visualización interactiva de casos atendidos en consulta externa distribuidos
+                            por departamento en todo el Perú. Incluye tooltips y descarga de imagen.
+                        </p>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <span class="stat-value">24</span>
+                                <span class="stat-label">Departamentos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">9.3K</span>
+                                <span class="stat-label">Casos Máx</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">6</span>
+                                <span class="stat-label">Rangos</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Placeholder Card 1 -->
+                <article class="graphic-card placeholder">
+                    <div class="card-image">
+                        <div class="card-preview placeholder-preview">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                <rect x="8" y="24" width="8" height="32" rx="2" fill="currentColor" opacity="0.3" />
+                                <rect x="20" y="16" width="8" height="40" rx="2" fill="currentColor" opacity="0.5" />
+                                <rect x="32" y="20" width="8" height="36" rx="2" fill="currentColor" opacity="0.4" />
+                                <rect x="44" y="12" width="8" height="44" rx="2" fill="currentColor" opacity="0.6" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Próximamente</span>
+                        </div>
+                        <h3 class="card-title">Nuevo Gráfico</h3>
+                        <p class="card-description">
+                            Espacio reservado para futuras visualizaciones de datos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Placeholder Card 2 -->
+                <article class="graphic-card placeholder">
+                    <div class="card-image">
+                        <div class="card-preview placeholder-preview">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="8" opacity="0.2"
+                                    fill="none" />
+                                <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="8" opacity="0.5"
+                                    fill="none" stroke-dasharray="50 100" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Próximamente</span>
+                        </div>
+                        <h3 class="card-title">Nuevo Gráfico</h3>
+                        <p class="card-description">
+                            Espacio reservado para futuras visualizaciones de datos.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title">¿Interesado en colaborar?</h2>
+                <p class="section-description">
+                    Si tienes un proyecto de visualización de datos o quieres saber más sobre mi trabajo,
+                    no dudes en contactarme.
+                </p>
+                <div class="contact-info">
+                    <a href="mailto:contacto@ejemplo.com" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        contacto@ejemplo.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    © 2025 Portafolio de Gráficos. Visualizaciones creadas con Plotly.js y tecnologías web modernas.
+                </p>
+                <div class="footer-links">
+                    <a href="https://github.com" target="_blank" rel="noopener" class="footer-link">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M10 0C4.477 0 0 4.484 0 10.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0110 4.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0020 10.017C20 4.484 15.522 0 10 0z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll Script -->
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active nav link on scroll
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section[id]');
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

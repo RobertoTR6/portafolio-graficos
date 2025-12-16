@@ -1,0 +1,86 @@
+/* ===================================================================
+   ARCHIVO DE ESTILOS PARA EL MAPA
+   =================================================================== */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chart-container {
+    border: 2px dotted #cccccc;
+    padding: 20px;
+    max-width: 700px;
+    width: 100%;
+}
+
+h1 {
+    margin: 0 0 4px 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+p {
+    margin: 4px 0 16px;
+    color: #555;
+    font-size: 14px;
+}
+
+#mapaPeru {
+    width: 100%;
+    height: 75vh;
+    max-height: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.legend {
+    position: absolute;
+    bottom: 10px;
+    left: 150px; /* ubicación leyenda*/
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #E0E0E0;
+    z-index: 10;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-size: 13px;
+}
+
+.legend div {
+    display: flex;
+    align-items: center;
+    margin: 3px 0;
+}
+
+.legend span.box {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+    border: 1px solid #cccccc;
+}
+
+.download-btn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    background-color: #D8636A;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+    background-color: #C23C44;
+}
